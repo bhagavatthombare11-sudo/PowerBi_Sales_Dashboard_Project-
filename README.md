@@ -1,1 +1,1 @@
-# PowerBi_Sales_Dashboard_Project-
+# Super Store Sales Dashboard (Power BI)
