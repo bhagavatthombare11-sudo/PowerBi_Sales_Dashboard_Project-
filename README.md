@@ -29,3 +29,6 @@ Power BI Desktop, Power Query
 - Office Supplies leads categories; Phones leads sub-categories
 - COD is the most used payment mode by sales value (about 43%)
 - Average delivery time is about 4 days
+
+## Dashboard Preview
+![Dashboard](dashboard/dashboard.png)
