@@ -31,4 +31,4 @@ Power BI Desktop, Power Query
 - Average delivery time is about 4 days
 
 ## Dashboard Preview
-![Dashboard](dashboard/dashboard.png)
+![Dashboard](Dashboard Screenshot.png)
